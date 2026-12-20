@@ -1,0 +1,54 @@
+/* 主题变量 - 按 docs/前端详细设计.md §3.2.2 */
+.theme-matrix {
+  --primary-color: #00ff00;
+  --primary-light: #66ff66;
+  --primary-dark: #00cc00;
+  --bg-color: #0a0a0a;
+  --bg-secondary: #151515;
+  --bg-tertiary: #1a1a1a;
+  --text-color: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-muted: #707070;
+  --border-color: #00ff00;
+  --shadow-color: rgba(0, 255, 0, 0.3);
+  --danger-color: #ff4444;
+  --warning-color: #ffcc00;
+  --success-color: #00ff00;
+  --info-color: #00ffff;
+  --sidebar-bg: linear-gradient(180deg, #0a0a0a 0%, #151515 100%);
+  --sidebar-hover: rgba(0, 255, 0, 0.15);
+  --sidebar-active: rgba(0, 255, 0, 0.25);
+  --header-bg: #0a0a0a;
+  --header-border: #00ff00;
+  --card-bg: rgba(21, 21, 21, 0.95);
+  --card-border: #00ff00;
+  --card-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+  --glow-effect: drop-shadow(0 0 5px var(--primary-color));
+}
+
+.theme-fresh-mint {
+  --primary-color: #10b981;
+  --primary-light: #34d399;
+  --primary-dark: #059669;
+  --bg-color: #f0fdf4;
+  --bg-secondary: #dcfce7;
+  --bg-tertiary: #bbf7d0;
+  --text-color: #064e3b;
+  --text-secondary: #065f46;
+  --text-muted: #047857;
+  --border-color: #10b981;
+  --shadow-color: rgba(16, 185, 129, 0.15);
+  --danger-color: #ef4444;
+  --warning-color: #f59e0b;
+  --success-color: #10b981;
+  --info-color: #3b82f6;
+  --sidebar-bg: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
+  --sidebar-hover: rgba(16, 185, 129, 0.1);
+  --sidebar-active: rgba(16, 185, 129, 0.2);
+  --header-bg: #f0fdf4;
+  --header-border: #10b981;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-border: #10b981;
+  --card-shadow: 0 2px 10px rgba(16, 185, 129, 0.1);
+  --glow-effect: drop-shadow(0 0 5px var(--primary-color));
+}

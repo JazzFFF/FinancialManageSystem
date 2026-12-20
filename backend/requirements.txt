@@ -1,0 +1,13 @@
+Django>=5.0,<6
+djangorestframework>=3.14
+django-cors-headers>=4.3
+mysqlclient>=2.2; sys_platform != 'win32'
+PyMySQL>=1.1; sys_platform == 'win32'
+redis>=5.0
+django-redis>=5.4
+waitress>=2.1
+openpyxl>=3.1
+reportlab>=4.0
+pytest-django>=4.7
+black>=24.0
+isort>=5.13
